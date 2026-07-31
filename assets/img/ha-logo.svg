@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">HUAAN HA Logo</title><desc id="desc">Centered gold HA monogram on a deep blue circular medallion with gold rings.</desc>
+<defs>
+  <radialGradient id="blue" cx="34%" cy="25%" r="76%"><stop offset="0" stop-color="#315bc2"/><stop offset=".5" stop-color="#142f7e"/><stop offset="1" stop-color="#061747"/></radialGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3aa"/><stop offset=".28" stop-color="#f6d56b"/><stop offset=".6" stop-color="#c98b19"/><stop offset=".82" stop-color="#ffe88b"/><stop offset="1" stop-color="#a86a0b"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000" flood-opacity=".28"/></filter>
+  <filter id="textShadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#020b2b" flood-opacity=".65"/></filter>
+</defs>
+<g filter="url(#shadow)">
+  <circle cx="256" cy="256" r="244" fill="url(#gold)"/>
+  <circle cx="256" cy="256" r="231" fill="#3f2802"/>
+  <circle cx="256" cy="256" r="224" fill="url(#gold)"/>
+  <circle cx="256" cy="256" r="208" fill="url(#blue)" stroke="#e6bc4f" stroke-width="4"/>
+  <circle cx="256" cy="256" r="193" fill="none" stroke="#3156aa" stroke-width="3" opacity=".85"/>
+</g>
+<text x="256" y="270" text-anchor="middle" dominant-baseline="middle" font-family="Georgia, 'Times New Roman', serif" font-size="208" font-weight="700" letter-spacing="-15" fill="url(#gold)" stroke="#734700" stroke-width="2.5" paint-order="stroke" filter="url(#textShadow)">HA</text>
+</svg>
