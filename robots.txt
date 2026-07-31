@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://huaantoken.com/sitemap.xml
